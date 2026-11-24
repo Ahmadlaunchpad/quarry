@@ -6,3 +6,4 @@
 - 2026-11-19 14:35 — Align card padding
 - 2026-11-20 15:16 — Update project notes
 - 2026-11-20 17:17 — Tidy list empty states
+- 2026-11-24 10:43 — Update the status labels
