@@ -9,3 +9,4 @@
 - 2026-11-24 10:43 — Update the status labels
 - 2026-11-24 16:17 — Record a follow-up in the notes
 - 2026-11-27 14:30 — Update project notes
+- 2026-11-27 16:42 — Simplify the header wording
