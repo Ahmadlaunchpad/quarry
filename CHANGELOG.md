@@ -11,3 +11,4 @@
 - 2026-11-27 14:30 — Update project notes
 - 2026-11-27 16:42 — Simplify the header wording
 - 2026-11-29 12:36 — Simplify the header wording
+- 2026-11-30 10:17 — Adjust the mobile spacing
