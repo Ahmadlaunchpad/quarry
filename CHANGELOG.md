@@ -13,3 +13,4 @@
 - 2026-11-29 12:36 — Simplify the header wording
 - 2026-11-30 10:17 — Adjust the mobile spacing
 - 2026-12-01 09:44 — Tighten validation messages
+- 2026-12-02 11:01 — Clean up unused styles
