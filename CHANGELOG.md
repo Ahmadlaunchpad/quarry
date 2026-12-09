@@ -17,3 +17,4 @@
 - 2026-12-04 10:43 — Record a follow-up in the notes
 - 2026-12-08 15:11 — Clarify the error text
 - 2026-12-09 09:44 — Tighten validation messages
+- 2026-12-09 14:32 — Tidy list empty states
