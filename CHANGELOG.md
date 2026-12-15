@@ -21,3 +21,4 @@
 - 2026-12-09 17:57 — Polish button labels
 - 2026-12-14 14:57 — Review the latest screen changes
 - 2026-12-15 11:03 — Tighten validation messages
+- 2026-12-15 15:18 — Refresh the dashboard notes
