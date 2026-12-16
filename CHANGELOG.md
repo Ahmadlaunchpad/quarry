@@ -23,3 +23,4 @@
 - 2026-12-15 11:03 — Tighten validation messages
 - 2026-12-15 15:18 — Refresh the dashboard notes
 - 2026-12-16 10:01 — Clarify form helper text
+- 2026-12-16 11:03 — Update project notes
