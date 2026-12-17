@@ -25,3 +25,4 @@
 - 2026-12-16 10:01 — Clarify form helper text
 - 2026-12-16 11:03 — Update project notes
 - 2026-12-16 16:05 — Note today's progress
+- 2026-12-17 12:04 — Fix a small layout overlap
